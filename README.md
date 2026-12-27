@@ -7,7 +7,13 @@
 - [角色工坊方法技能](https://github.com/sleepy-zone/sleepy-character-lab/tree/main/skills/sleepy-character-studio)；[独立 360° 转台技能](https://github.com/sleepy-zone/sleepy-character-lab/tree/main/skills/sleepy-character-orbit)。
 - [Lightricks LTX 2.5](https://huggingface.co/Lightricks/LTX-2.5)；[ComfyUI 官方教程](https://docs.comfy.org/tutorials/video/ltx/ltx-2-5)；[Practical-RIFE](https://github.com/hzwer/Practical-RIFE)。
 
-角色工坊源码采用 PolyForm Noncommercial 1.0.0，商业使用需另行向原作者获得许可：[许可](https://github.com/sleepy-zone/sleepy-character-lab/blob/main/LICENSE)、[商用说明](https://github.com/sleepy-zone/sleepy-character-lab/blob/main/COMMERCIAL-LICENSE.md)。LTX 2.5 模型也有自己的许可与下载条件。请自行阅读遵守。这里不重新分发原作者源码、模型、原始图片、声音或凭证，只分享我们整理的测试步骤、原创提示词和 API 参数。这是学习/评测记录，不代表商业使用已获授权。
+角色工坊源码采用 PolyForm Noncommercial 1.0.0，商业使用需另行向原作者获得许可：[许可](https://github.com/sleepy-zone/sleepy-character-lab/blob/main/LICENSE)、[商用说明](https://github.com/sleepy-zone/sleepy-character-lab/blob/main/COMMERCIAL-LICENSE.md)。LTX 2.5 模型适用 [LTX-2.x Community License Agreement](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x) 及模型页下载条件，不同于推理代码的 Apache-2.0 许可证。请自行阅读遵守。这里不重新分发原作者源码、模型、原始图片、声音或凭证，只分享我们整理的测试步骤、原创提示词和 API 参数。这是学习/评测记录，不代表第三方工具或模型的商业使用已获授权。
+
+## 金韭菜 AI 影像实验室｜分享与使用许可
+
+本系列分享真实视频制作实验、可复现工作流、原创提示词、效果与踩坑经验。对于本仓由 crypto金韭菜 原创且有权授权的文字、提示词、脚本和参数整理，免费允许个人及商业使用、复制、修改与再分发；请保留 crypto金韭菜 署名、原仓库链接及本许可说明。不可暗示原作者或金韭菜为衍生作品背书。仅在我们有权授权的范围内提供许可，不对第三方内容授权。
+
+引用或使用 SleepyZone、Lightricks、ComfyUI、RIFE 等第三方项目、模型、代码或素材时，应遵守各自许可和署名要求；特别是角色工坊的商业授权须向原作者另行取得。我们公开的是独立实测经验，而不是转售或重新授权第三方项目。
 
 ## 最简单的复现路径（不用先学建模）
 
@@ -47,3 +53,8 @@ python run_workflow.py first-last.api.json
 用于复现实测节点组合。修改 prompts 和输入图后再提交；公开版已做语法和节点引用校验，未另起完整GPU生成。
 
 
+
+### 安全提示
+只启动你自己的本机 ComfyUI，不开启公网监听，不使用陌生中转地址，不分享 API key、浏览器 Cookie 或个人参考图给未经授权的服务。脚本仅使用文字形式的本机回环地址，拒绝代理和重定向，拒绝未知节点与输入/输出路径穿越；运行前显示设备并要求确认。运行 python run_workflow.py first-last.api.json --check-only 可离线验收，不启动生成。即使允许的节点也应来自可信 ComfyUI 安装，未知第三方自定义节点和工作流仍需审查。
+
+分享截图或排错日志前，请先遮住设备型号、私人路径及可能出现的凭证。请使用最新 main；旧版提交器未完整阻止代理和重定向，不建议使用。
