@@ -42,7 +42,8 @@
 - crypto金韭菜 · 自己的复现实测笔记，2026-12-28。SleepyZone、Lightricks、ComfyUI 与 RIFE 的贡献均归各自原作者。
 
 ### API 用户运行示例
-在 ComfyUI 服务启动并确认空闲后，在此目录执行：
-python run_workflow.py first-last.api.json --url http://127.0.0.1:8188
+先在自己的电脑上安装、启动 ComfyUI，确认队列空闲，再在本目录的终端运行以下命令（技术用户可按脚本帮助设置自己电脑的服务地址；这不是在线演示网站）：
+python run_workflow.py first-last.api.json
 用于复现实测节点组合。修改 prompts 和输入图后再提交；公开版已做语法和节点引用校验，未另起完整GPU生成。
+
 
